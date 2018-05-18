@@ -1,8 +1,4 @@
 
-TomiNote Help
-
-　
-
 [ --- Note --- ]
 
 　
@@ -18,8 +14,6 @@ This program uses dynamic load node, when you open a database, it will not load 
 You can use the command line parameter --c or --config to specify the directory of the configuration file, such as: TomiNote --config=~/.config/TomiNote
 
 You can use the command line parameter --l or --lang to specify the directory of the language files, such as: TomiNote --lang=/usr/share/TomiNote/languages
-
-　
 
 　
 
@@ -61,8 +55,6 @@ Clrl + Drag -> Release Ctrl Key -> Release Mouse Button
 
 　
 
-　
-
 Copy To Target Front:
 
 Alt + Shift + Drag -> Release Mouse Button -> Release Alt and Shift Key
@@ -84,8 +76,6 @@ Alt + Shift + Drag -> Release Alt and Shift Key -> Release Mouse Button
 Copy To Target Last Child:
 
 Alt + Drag -> Release Alt Key -> Release Mouse Button
-
-　
 
 　
 
@@ -117,13 +107,9 @@ Alt + Drag(Move Backward) -> Release Mouse Button -> Release Alt Key
 
 　
 
-　
-
 You can drag node from the Directory Tree and drop into the Recycler, or drag from the Recycler and drop into the Directory Tree.
 
 Note: If your system does not support "Alt + drag" operation, you can use "Ctrl + Alt + drag" to copy the node.
-
-　
 
 　
 
@@ -141,8 +127,6 @@ All Drop-Down Lists in this program are supports press the Shift key to delete i
 
 　
 
-　
-
 [ --- Save And Backup --- ]
 
 　
@@ -152,8 +136,6 @@ The Auto Save Timer will start after opening the file, and will reset after savi
 You can change the Auto Save Timer interval in the Options dialog box. If set to 0, Auto Save is disabled.
 
 The Auto Save function checks the remaining time every minute, and if the remaining time is 0, Auto Save is performed and the remaining time is reset.
-
-　
 
 　
 
@@ -168,8 +150,6 @@ The Auto Backup function checks the remaining time every minute, and if the rema
 When you close the database, the remaining time of Auto Backup will store to the database.
 
 You can see the remaining time for Auto Save and Auto Backup in the Status Bar.
-
-　
 
 　
 
@@ -191,8 +171,6 @@ You can discard the history to free up memory. You can do this in the Options di
 
 　
 
-　
-
 [ --- Search And Replace --- ]
 
 　
@@ -206,8 +184,6 @@ The Search Results or Replace Results are listed in the Information Bar. You can
 The maximum number of search results is limited to 50000 because too many search results will cause the Information Bar load slowly. You can modify this value in the Options dialog box. If it is set to 0, there is no limit.
 
 Search and Replace are performed in a separate thread, and you can abort the Search or Replace process at any time by clicking the Stop button in the Toolbar.
-
-　
 
 　
 
@@ -233,8 +209,6 @@ Note: If the pasted content contains Line-Ending character that do not match the
 
 　
 
-　
-
 [ --- Import And Export --- ]
 
 　
@@ -255,11 +229,9 @@ Note: The Backup function is implemented using the "Export To Database" function
 
 　
 
-　
-
 [ --- Utils --- ]
 
-
+　
 
 The Sort tool can sort sibling nodes or subnodes.
 
@@ -407,8 +379,6 @@ Every time a "loop=n" (n>0) is encountered, the previous loop will start executi
 
 　
 
-　
-
 [ --- Others --- ]
 
 　
@@ -422,8 +392,6 @@ You can switch between bright theme and dark theme, and you can also customize t
 When you perform a Collapse operation, if the current node has no children, its parent node is collapsed. If you hold down the Shift key, you can collapse to the Root Node.
 
 In the case of the TreeBar is closed, you can use "Ctrl + PageUp" and "Ctrl + PageDown" to switch nodes for browsing.
-
-　
 
 　
 
@@ -486,8 +454,6 @@ Toggle Theme                  : Ctrl + Q / Alt + 4
 　
 
 Help                          : F1 / Shift + F1
-
-　
 
 　
 
@@ -859,8 +825,6 @@ TomiNote.zu.po    = Zulu
 
 　
 
-　
-
 [ --- 注意 --- ]
 
 　
@@ -876,8 +840,6 @@ TomiNote.zu.po    = Zulu
 你可以使用命令行参数 --c 或 --config 来指定配置文件的存放目录，例如：--config=~/.config/TomiNote
 
 你可以使用命令行参数 --l 或 --lang 来指定语言文件的存放目录，例如：--lang=/usr/share/TomiNote/languages
-
-　
 
 　
 
@@ -899,13 +861,19 @@ TomiNote.zu.po    = Zulu
 
 Clrl + Shift + 拖拽 -> 释放鼠标按键 -> 释放 Ctrl 和 Shift 键
 
+　
+
 移动到目标之后：
 
 Ctrl + 拖拽 -> 释放鼠标按键 -> 释放 Ctrl 键
 
+　
+
 移动到目标子节点最前：
 
 Clrl + Shift + 拖拽 -> 释放 Ctrl 和 Shift 键 -> 释放鼠标按键
+
+　
 
 移动到目标子节点最后：
 
@@ -917,13 +885,19 @@ Clrl + 拖拽 -> 释放 Ctrl 键 -> 释放鼠标按键
 
 Alt + Shift + 拖拽 -> 释放鼠标按键 -> 释放 Alt 和 Shift 键
 
+　
+
 复制到目标之后：
 
 Alt + 拖拽 -> 释放鼠标按键 -> 释放 Alt 键
 
+　
+
 复制到目标子节点最前：
 
 Alt + Shift + 拖拽 -> 释放 Alt 和 Shift 键 -> 释放鼠标按键
+
+　
 
 复制到目标子节点最后：
 
@@ -939,6 +913,8 @@ Alt + 拖拽 -> 释放 Alt 键 -> 释放鼠标按键
 
 Ctrl + 拖拽（向前移动） -> 释放鼠标按键 -> 释放 Ctrl 键
 
+　
+
 移动到目标之后：
 
 Ctrl + 拖拽（向后移动） -> 释放鼠标按键 -> 释放 Ctrl 键
@@ -948,6 +924,8 @@ Ctrl + 拖拽（向后移动） -> 释放鼠标按键 -> 释放 Ctrl 键
 复制到目标节点之前：
 
 Alt + 拖拽（向前移动） -> 释放鼠标按键 -> 释放 Alt 键
+
+　
 
 复制到目标节点之后：
 
@@ -963,315 +941,185 @@ Alt + 拖拽（向后移动） -> 释放鼠标按键 -> 释放 Alt 键
 
 　
 
-　
-
 [ --- 最近打开的文件 --- ]
 
 　
 
 在“文件”菜单中会列出“最近打开的文件”，该列表中的菜单顺序不会发生改变，方便你快速找到上次打开的文件，如果你打开的文件数量超过 10 个，则最早打开的文件项将被移除。如果你想删除某个文件项，可按住 Shift 键不放，然后点击该文件项即可。
 
-
+　
 
 本程序中的所有“下拉列表”都支持通过 Shift 键删除项目，比如“最近搜索的字符串列表”，“最近替换的字符串列表”。
 
+　
 
-
-
-
-
+　
 
 [ --- 保存和备份 --- ]
 
-
+　
 
 “自动保存”计时器会在打开文件时启动，会在保存文件时自动复位。
 
-
-
 你可以在“选项”对话框中修改“自动保存”的时间间隔，如果设置为 0，则“自动保存”功能将被禁用。
-
-
 
 “自动保存”功能会每分钟检查一次剩余时间，如果剩余时间为 0，则执行“自动保存”，并将剩余时间复位。
 
-
-
-
-
-
+　
 
 “自动备份”计时器会在第一次保存文件时启动，如果你在上次备份之后从未保存过文件，则“自动备份”计时器将不会启动。
 
-
-
 你可以在“选项”对话框中修改“自动备份”的时间间隔，如果设置为 0，则“自动备份”功能将被禁用。
-
-
 
 你可以在“选项”对话框中修改“自动备份”的文件总数，如果设置为 0，则“自动备份”功能将被禁用。
 
-
-
 “自动备份”功能会每分钟检查一次剩余时间，如果剩余时间为 0，则执行“自动备份”，并将剩余时间复位。
-
-
 
 关闭数据库时，“自动备份”的剩余时间将被存储到数据库中。
 
-
-
 你可以在“状态栏”中看到“自动保存”和“自动备份”的剩余时间。
 
+　
 
-
-
-
-
+　
 
 [ --- 历史记录 --- ]
 
-
+　
 
 本程序会保留所有节点的“历史记录”，包括所有“替换”和“脚本”操作的“历史记录”都会被保留，你可以随时对任何节点进行“撤销”或“恢复”操作。
 
-
-
 当你通过“工具栏”按钮进行“撤销”或“恢复”操作时，笔记中的改动部分将会被选中，方便你知道撤销或恢复了什么内容。如果你通过快捷键执行“撤销”或“恢复”操作，则不会选中这些内容。
-
-
 
 你可以在“选项”对话框中限制单个节点的“历史记录最大容量”和“历史记录最少数量”，如果设置为 0，则表示没有限制。历史记录会优先保证“最少数量”限制，其次才会考虑“最大容量”限制。
 
-
-
 你可以丢弃历史记录以便释放内存，你可以在“选项”对话框中执行该操作。
 
+　
 
-
-
-
-
+　
 
 [ --- 搜索和替换 --- ]
 
-
+　
 
 你可以在“节点名称”和“节点内容”中搜索或替换文本。你可在“所选节点”或“所选分支”或“所有节点”中搜索或替换文本。
 
-
-
 在“搜索”对话框中，输入“搜索内容”或“替换内容”后，也可以通过“Ctrl + 回车”来执行“搜索”或“替换”操作。
-
-
 
 “搜索”或“替换”结果将在“信息栏”列出，你可以双击“信息栏”中的条目以跳转到搜索结果所对应的位置，或者通过 F3 或 F4 键来依次浏览搜索结果。
 
-
-
 搜索结果的最大数量限制为 50000，因为太多的搜索结果会导致“信息栏”加载缓慢。你可以在“选项”对话框中修改这个值，如果设置为 0 则表示没有限制。
-
-
 
 “搜索”和“替换”是在一个“单独的线程”中执行的，你可以通过点击“工具栏”中的“停止”按钮随时中止“搜索”或“替换”过程。
 
+　
 
+“搜索框”和“替换框”中的“回车符”和“换行符”将被转换为 \\r 和 \\n，“制表符”将被转换为 \\t，“反斜线”不会被处理，只有“特殊字符前面的单独反斜线”会被转换为 \\\\。例如：
 
+'\\a\\\\'#10 会被转换为 '\\a\\\\\\n'（特殊字符 #10 前面的双反斜线会被忽略）
 
+'\\a\\'#10 会被转换为 '\\a\\\\\\n'（特殊字符 #10 前面的单反斜线会被转换）
 
+如果你执行了“搜索”或“替换”操作，则“搜索内容”或“替换内容”中的“\\r \\n \\t \\\\ \\xFF”将会被转换为“回车符、换行符、制表符、反斜线、ASCII 码 FF 所对应的字符”，如果 \\x 之后的两个字符不是十六进制字符，则 \\x 不会被转换。
 
-
-“搜索框”和“替换框”中的“回车符”和“换行符”将被转换为 \r 和 \n，“制表符”将被转换为 \t，“反斜线”不会被处理，只有“特殊字符前面的单独反斜线”会被转换为 \\。例如：
-
-
-
-'\a\\'#10 会被转换为 '\a\\\n'（特殊字符 #10 前面的双反斜线会被忽略）
-
-
-
-'\a\'#10 会被转换为 '\a\\\n'（特殊字符 #10 前面的单反斜线会被转换）
-
-
-
-如果你执行了“搜索”或“替换”操作，则“搜索内容”或“替换内容”中的“\r \n \t \\ \xFF”将会被转换为“回车符、换行符、制表符、反斜线、ASCII 码 FF 所对应的字符”，如果 \x 之后的两个字符不是十六进制字符，则 \x 不会被转换。
-
-
-
-
-
-
+　
 
 “搜索”对话框中的“名称过滤”选项用来指定要过滤的节点名称，过滤条件使用正则表达式语法，只有名称与过滤条件相匹配的节点才会执行“搜索”或“替换”操作。
 
+　
 
-
-
-
-
-
-注意：“搜索”和“替换”操作是从数据库中获取内容进行处理的，数据库中使用的行尾符是 \n，所以你永远也搜索不到 \r 字符。
-
-
+注意：“搜索”和“替换”操作是从数据库中获取内容进行处理的，数据库中使用的行尾符是 \\n，所以你永远也搜索不到 \\r 字符。
 
 注意：如果“粘贴的内容”中含有与当前系统不匹配的行尾符，可以通过“切换到其它节点再切换回来”的方式将行尾符转换为当前系统的行尾符。错误的行尾符会导致“搜索结果显示错误”。
 
+　
 
-
-
-
-
+　
 
 [ --- 导入和导出 --- ]
 
-
+　
 
 你可以从“文本文件”或“目录”或“数据库文件”中导入数据到当前数据库，你也可以将当前数据库中的“节点”、“分支”或“整棵树”导出到“文本文件”或“目录”或“数据库文件”中。
 
-
-
 “导出到数据库”功能会压缩数据库中的零碎空间。
-
-
 
 如果你将数据导出到一个已存在的数据库文件中，则目标文件中的原始数据不会被覆盖，新的数据将被追加到目标文件的尾部。
 
-
-
 注意：导入的文件只支持 UTF8 格式的文本文件。
-
-
 
 注意：“另存为”操作是使用“导出到数据库”功能实现的。但是“另存为”操作将会首先删除目标文件，而不会保留目标文件中的数据。
 
-
-
 注意：“备份”功能是使用“导出到数据库”功能实现的，“备份”功能会备份“目录树”和“回收站”中的节点。
 
+　
 
-
-
-
-
+　
 
 [ --- 工具 --- ]
 
-
+　
 
 “排序”工具可以对同级节点或子节点进行排序。
 
-
-
-
-
-
+　
 
 “拆分”工具可以将笔记拆分成多个子节点。
 
-
-
 “拆分”工具中的“分隔符”是用来拆分笔记的符号，使用正则表达式语法，本程序会在笔记中搜索该“分隔符”，然后将“分隔符”前后的文本拆分成两部分，分别存入不同的子节点中。“标题”也使用正则表达式语法，本程序会在拆分后的内容中搜索“标题”字符串，找到后，会将该字符串作为子节点的标题使用。如果选中“包含分隔符”选项，则“分隔符”字符串会被包含在拆分后的文本中，否则不会包含，如果选中“添加前缀数字”选项，则会在子节点标题的前面添加数字序号，数字的个数在后面的“编辑框”中指定。
 
-
-
-
-
-
+　
 
 “重命名”工具可以在“节点名称”或“节点内容”中搜索字符串，然后将搜索到的字符串替换为指定内容，再使用替换后的内容重命名节点。
 
-
-
 在“重命名”工具中，“搜索内容”和“替换内容”必须使用正则表达式。重命名操作会对当前节点及其子孙节点进行重命名操作，如果某个节点的搜索结果为空，则会忽略该节点，不对其进行重命名操作。如果选中了“作用于指定深度的节点”，则只有指定深度的节点会被重命名，不属于该深度的节点会被忽略。
 
-
-
-
-
-
+　
 
 “脚本”工具可以对多个节点执行“多重替换”操作。你可以在“脚本”工具里面编辑脚本，也可以使用“主程序”直接打开脚本数据库进行编辑。脚本数据库存放在 config 目录中，文件名是 script.tdb。
 
-
-
 “脚本”工具中的“名称过滤”选项用来指定要过滤的节点名称，过滤条件使用正则表达式语法，只有名称与过滤条件相匹配的节点才会执行脚本。
-
-
 
 你可以在“笔记栏”的右键菜单中看到“脚本”菜单，里面列出了所有的脚本名称，你可以通过它对“当前笔记”执行“脚本”操作，或对“选定的文本”执行“脚本”操作。
 
-
-
-
-
-
+　
 
 “脚本”的内容很简单，就是两行内容的重复，一行是要搜索的内容，一行是要替换的内容，搜索的内容必须以“srch=”开头，替换的内容必须以“repl=”开头，这样的两行内容可以重复多次，例如：
 
-
-
-----------
-
+```
 srch=Dad
-
 repl=Son
 
-
-
 srch=Mom
-
 repl=Daughter
-
-----------
-
-
+```
 
 这个脚本会将所有的“Dad”替换为“Son”，将所有的“Mom”替换为“Daughter”。
 
-
-
-
-
-
+　
 
 你可以使用“case=True”来区分大小写，或用“case=False”来忽略大小写，例如：
 
-
-
-----------
-
+```
 case=True
 
-
-
 srch=Dad
-
 repl=Son
-
-
 
 case=False
 
-
-
 srch=Mom
-
 repl=Daughter
-
-----------
-
-
+```
 
 case=True 是默认选项。
 
+　
 
-
-
-
-
+　
 
 此外，你还可以使用“mode=”来指定搜索模式，一共有 3 种模式可以使用：
-
-
 
 mode=General
 
@@ -1279,191 +1127,113 @@ mode=RegExpr
 
 mode=OneToOne
 
-
-
 mode=General 是默认选项，就是普通的搜索和替换功能。
 
-
+　
 
 “RegExpr”模式是使用“正则表达式”进行搜索和替换，用法如下：
 
-
-
-----------
-
+```
 mode=RegExpr
 
-
-
 srch=([a-zA-Z])([0-9])
-
 repl=$1 $2
-
-
 
 srch=([0-9])([a-zA-Z])
-
 repl=$1 $2
-
-----------
-
-
+```
 
 这个脚本会在所有字母和数字之间添加一个空格。
 
-
-
 “OneToOne”模式是“一对一”的普通搜索和替换，用法如下：
 
-
-
-----------
-
+```
 mode=OneToOne
-
 case=False
 
-
-
 srch=Dad|Mom|Cat|Chicken
-
 repl=Son|Daughter|Dog|Duck
+```
 
-----------
+这个脚本会将“Dad”替换为“Son”，将“Mom”替换为“Daughter”，将“Cat”替换为“Dog”，将“Chicken”替换为“Duck”。此模式不支持正则表达式。如果你想搜索“|”字符，你可以使用“\\x7C”来搜索它。
 
+　
 
-
-这个脚本会将“Dad”替换为“Son”，将“Mom”替换为“Daughter”，将“Cat”替换为“Dog”，将“Chicken”替换为“Duck”。此模式不支持正则表达式。如果你想搜索“|”字符，你可以使用“\x7C”来搜索它。
-
-
-
-
-
-
+　
 
 另外，你还可以使用“loop=”来指定一些替换操作的循环次数，例如：
 
-
-
-----------
-
+```
 mode=RegExpr
-
-
 
 loop=9999
 
 srch=“([^“”]*)“
-
 repl=“$1”
 
-
-
 srch=”([^“”]*)”
-
 repl=”$1“
 
 loop=End
-
-----------
-
-
+```
 
 这个脚本将执行“loop=9999”和“loop=End”之间的替换操作多次，如果要搜索的内容是：
 
-
-
-“AAA”,“BBB“,”CCC“,”DDD“
-
-
+`“AAA”,“BBB“,”CCC“,”DDD“`
 
 那么脚本会将其替换为：
 
-
-
-“AAA”,“BBB”,“CCC”,“DDD”
-
-
+`“AAA”,“BBB”,“CCC”,“DDD”`
 
 它不会真的执行 9999 次，如果在某次循环中没有找到任何匹配的内容，则循环会被终止。如果在“loop=End”之后没有更多的脚本，则“loop=End”可以省略。你也可以像这样使用“loop=”（这里有 2 个循环，一个是从第一个“loop=9999”到第二个“loop=9999”，另一个是从第二个“loop=9999”到脚本结束）：
 
-
-
-----------
-
+```
 mode=RegExpr
-
-
 
 loop=9999
 
 srch=“([^“”]*)“
-
 repl=“$1”
 
-
-
 srch=”([^“”]*)”
-
 repl=”$1“
-
-
 
 loop=9999
 
 srch=‘([^‘’]*)‘
-
 repl=‘$1’
 
-
-
 srch=’([^‘’]*)’
-
 repl=’$1‘
-
-----------
-
-
+```
 
 每当遇到一个“Loop=n”(n>0)时，都会开始执行前一个循环。
 
+　
 
-
-
-
-
+　
 
 [ --- 其它 --- ]
 
-
+　
 
 你可以在“选项”对话框中设置“字体名称”和“字体大小”，如果字体名称设置为空，则表示使用系统默认的字体名称，如果字体大小设置为 0，则表示使用系统默认的字体大小。
 
-
-
 你也可以使用“Ctrl + 鼠标滚轮”或“Ctrl + Shift + 鼠标滚轮”来调整字体大小。
-
-
 
 你可以在“亮色主题”和“暗色主题”之间进行切换，你也可以自定义各个主题的“前景色”和“背景色”。
 
-
-
 在执行“折叠”操作时，如果当前节点没有子节点，则会折叠其“父节点”。如果按住 Shift 键不放，可以折叠到“根节点”。
-
-
 
 在关闭目录树的情况下，你可以使用“Ctrl + PageUp”和“Ctrl + PageDown”来切换节点进行浏览。
 
+　
 
-
-
-
-
+　
 
 [ --- 部分快捷键 --- ]
 
-
+　
 
 搜索或替换          ： Ctrl + F
 
@@ -1473,25 +1243,25 @@ repl=’$1‘
 
 工具                ： Ctrl + G
 
-
+　
 
 回收节点            ： Ctrl + Shift + Delete
 
 删除节点            ： Alt + Shift + Delete
 
-
+　
 
 选择前一节点        ： Ctrl + PageUp
 
 选择后一节点        ： Ctrl + PageDown
 
-
+　
 
 撤销                ： Ctrl + Z
 
 重做                ： Ctrl + Shift + Z / Ctrl + Y
 
-
+　
 
 切换菜单栏          ： F5
 
@@ -1505,33 +1275,31 @@ repl=’$1‘
 
 切换回收站          ： F8  /  Alt + 3
 
-
+　
 
 切换全屏            ： F11
 
 切换满窗            ： F12
 
-
+　
 
 切换主题            ： Ctrl + Q / Alt + 4
 
-
+　
 
 帮助                ：F1 / Shift + F1
 
+　
 
-
-
-
-
+　
 
 [ --- 语言文件 --- ]
 
-
+　
 
 你可以在 languages 目录中放置自己的“语言文件”，以实现程序的本地化。各个“语言文件”所对应的语言如下：
 
-
+　
 
 TomiNote.af.po    = 南非荷兰语
 
