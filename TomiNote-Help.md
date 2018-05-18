@@ -1,355 +1,261 @@
 
 TomiNote Help
 
-
+　
 
 [ --- Note --- ]
 
-
+　
 
 This program only supports characters in the range of "Unicode UCS-2" (0000 ~ FFFF). If there are characters beyond this range in your database, the function of "History" and "Search or Replace" will be abnormal.
 
-
-
 The database engine used by this program is SQLite3, you need to install SQLite3 in order to use this program normally, or you can put the SQLite3 dynamic link library file (sqlite3.dll in Windows or libsqlite3.so in Linux) into the "lib" directory of the program's directory.
-
-
 
 All configuration information for this program is saved in the ".ini" file with the same name as the program, you can delete the configuration file to make the program restore the default settings, configuration file is in the 'config' directory of the program's directory.
 
-
-
 This program uses dynamic load node, when you open a database, it will not load all the nodes, only the first depth nodes will be loaded, when you expand a node, its child nodes will be loaded, so you don't have to worry about loading too much data too slow, but the count of nodes should not exceed 2147483640, which is determined by the type of integer used in the program, you can modify the source code to make it support more the number of nodes, but also consume more database space.
-
-
 
 You can use the command line parameter --c or --config to specify the directory of the configuration file, such as: TomiNote --config=~/.config/TomiNote
 
-
-
 You can use the command line parameter --l or --lang to specify the directory of the language files, such as: TomiNote --lang=/usr/share/TomiNote/languages
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Move And Copy Node --- ]
 
-
+　
 
 You can use Move Up or Move Down functions to move the selected node, if you move up the first node, the node will be moved to the end, if you move down the last node, the node will be moved to the head.
 
-
-
 You can use Move Left or Move Right to move the selected node, then the node looks like it is moved left or right. Note that if the node is in the Expanded state, then after the Move Right, all its child nodes will be moved to behind itself. If the node is in the Collapsed state, its child nodes will remain (this is more in line with what you would like to see).
-
-
 
 You can also drag and drop the node as follows:
 
-
-
-
-
-
+　
 
 Move To Target Front:
 
 Clrl + Shift + Drag -> Release Mouse Button -> Release Ctrl and Shift Key
 
-
+　
 
 Move To Target Behind:
 
 Ctrl + Drag -> Release Mouse Button -> Release Ctrl Key
 
-
+　
 
 Move To Target First Child:
 
 Clrl + Shift + Drag -> Release Ctrl and Shift Key -> Release Mouse Button
 
-
+　
 
 Move To Target Last Child:
 
 Clrl + Drag -> Release Ctrl Key -> Release Mouse Button
 
+　
 
-
-
-
-
+　
 
 Copy To Target Front:
 
 Alt + Shift + Drag -> Release Mouse Button -> Release Alt and Shift Key
 
-
+　
 
 Copy To Target Behind:
 
 Alt + Drag -> Release Mouse Button -> Release Alt Key
 
-
+　
 
 Copy To Target First Child:
 
 Alt + Shift + Drag -> Release Alt and Shift Key -> Release Mouse Button
 
-
+　
 
 Copy To Target Last Child:
 
 Alt + Drag -> Release Alt Key -> Release Mouse Button
 
+　
 
-
-
-
-
+　
 
 Drag and Drop has a feature: if you only use the Ctrl or Alt keys to drag and drop (without the Shift key), then if you are dragging forward, you can drag the node to the front of the target, if you are dragging backward, you can drag the node to the behind of the target. E.g:
 
-
-
-
-
-
+　
 
 Move To Target Front:
 
 Ctrl + Drag(Move Forward) -> Release Mouse Button -> Release Ctrl Key
 
-
+　
 
 Move To Target Behind:
 
 Ctrl + Drag(Move Backward) -> Release Mouse Button -> Release Ctrl Key
 
-
-
-
-
-
+　
 
 Copy To Target Front:
 
 Alt + Drag(Move Forward) -> Release Mouse Button -> Release Alt Key
 
-
+　
 
 Copy To Target Behind:
 
 Alt + Drag(Move Backward) -> Release Mouse Button -> Release Alt Key
 
+　
 
-
-
-
-
+　
 
 You can drag node from the Directory Tree and drop into the Recycler, or drag from the Recycler and drop into the Directory Tree.
 
-
-
 Note: If your system does not support "Alt + drag" operation, you can use "Ctrl + Alt + drag" to copy the node.
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Recent Files --- ]
 
-
+　
 
 The recent files will listed in the File menu. The menu order in this list will not change, to facilitate you to quickly find the last opened file. If you open more than 10 files, the oldest opened file item will be removed from the list. If you want to remove a recent file item, you can hold down the Shift key and then click the recent file item.
 
-
-
 All Drop-Down Lists in this program are supports press the Shift key to delete item also. such as "recent search string list" or "recent replace string list".
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Save And Backup --- ]
 
-
+　
 
 The Auto Save Timer will start after opening the file, and will reset after saving the file.
 
-
-
 You can change the Auto Save Timer interval in the Options dialog box. If set to 0, Auto Save is disabled.
-
-
 
 The Auto Save function checks the remaining time every minute, and if the remaining time is 0, Auto Save is performed and the remaining time is reset.
 
+　
 
-
-
-
-
+　
 
 The Auto Backup Timer will start after the first time save the file. If you never saved the file after last backup, the Auto Backup Timer will not start.
 
-
-
 You can change the Auto Backup Timer interval in the Options dialog box. If set to 0, Auto Backup is disabled.
-
-
 
 You can change the maximum count of Auto Backup files in the Options dialog box. If set to 0, Auto Backup is disabled.
 
-
-
 The Auto Backup function checks the remaining time every minute, and if the remaining time is 0, Auto Backup is performed and the remaining time is reset.
-
-
 
 When you close the database, the remaining time of Auto Backup will store to the database.
 
-
-
 You can see the remaining time for Auto Save and Auto Backup in the Status Bar.
 
+　
 
+　
 
-
-
-
+　
 
 [ --- History Record --- ]
 
-
+　
 
 This program will keep the History of all nodes, including the history of all Replace and Script operations, you can Undo or Redo any node at any time.
 
-
-
 When you Undo or Redo through the Toolbar button, the changes in the note will be selected so that you can know what is changed. If you Undo or Redo via a shortcut, nothing will be selected.
-
-
 
 You can limit the maximum capacity and minimum count of single node's history in the Options dialog box. If you set it to 0, there is no limit. the history will give priority to the Minimum Count limit, and secondly will consider the Maximum Capacity limit.
 
-
-
 You can discard the history to free up memory. You can do this in the Options dialog box.
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Search And Replace --- ]
 
-
+　
 
 You can search for text in Node Name and Node Content. You can search for text in Selected Node or Selected Branch or Whole Tree.
 
-
-
 In the Search dialog box, after entering Search String or Replace String, you can also perform Search or Replace operation with "Ctrl + Enter".
-
-
 
 The Search Results or Replace Results are listed in the Information Bar. You can double-click the entry in the Information Bar to jump to the corresponding location of the search results, or browse the search results in turn by using the F3 or F4 key.
 
-
-
 The maximum number of search results is limited to 50000 because too many search results will cause the Information Bar load slowly. You can modify this value in the Options dialog box. If it is set to 0, there is no limit.
-
-
 
 Search and Replace are performed in a separate thread, and you can abort the Search or Replace process at any time by clicking the Stop button in the Toolbar.
 
+　
 
-
-
-
-
+　
 
 The Carriage Return Character and the NewLine Character in Search Box and Replace Box will be converted to \nr \\n, the Tab Character will be converted to \\t, the Backslash Character will not be processed, only "the separate backslash in front of special character" will be converted to \\\\. For example:
 
-
-
 '\\a\\\\'#10 will be converted to '\\a\\\\\\n' (the double backslash in front of special character #10 will be ignored),
-
-
 
 '\\a\\'#10 will be converted to'\\a\\\\\\n' (the separate backslash in front of special character #10 will be converted).
 
-
-
 If you perform a Search or Replace operation, the "\\r \\n \\t \\\\ \\xFF" in the Search String or Replace String will be converted to "Carriage Return, NewLine, Tab, Backslash, and Ascii Character Char($FF)". \\x will not be converted if the two characters after \\x are not hexadecimal characters.
 
-
-
-
-
-
+　
 
 The Name Filter option in the Search dialog box is used to specify the name of the node to be filtered. The filter condition uses regular expression syntax. Only nodes whose name matches the filter condition perform Search or Replace operations.
 
-
-
-
-
-
+　
 
 Note: The Search and Replace operations are taken the content from the database to process, and the Line-Ending used in the database is \\n, so you can never find the \\r character.
 
-
-
 Note: If the pasted content contains Line-Ending character that do not match the current system, you can convert the Line-Ending to the current system's Line-Ending by "switching to other node and then switching back". The wrong Line-Ending will cause the search result to display incorrectly.
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Import And Export --- ]
 
-
+　
 
 You can import data from the Text File or Directory or Database File to the current database, you can also export the Node or the Branch or the Whole Tree in the current database to Text File or Directory or Database File.
 
-
-
 The "Export To Database" function will compress the fragmented space in the database.
-
-
 
 If you export the data to an existing database file, the original data in the target file will not be overwritten, and the new data will be append to the end of the target file.
 
-
-
 Note: The files to be imported only supports the text file of the UTF8 format.
-
-
 
 Note: The Save As operation is implemented using the "Export To Database" function. The Save As operation will delete the target file first, without retaining the data in the target file.
 
-
-
 Note: The Backup function is implemented using the "Export To Database" function, the Backup funciton will backup the nodes in the Directory Tree and Recycler.
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Utils --- ]
 
@@ -357,119 +263,61 @@ Note: The Backup function is implemented using the "Export To Database" function
 
 The Sort tool can sort sibling nodes or subnodes.
 
-
-
-
-
-
+　
 
 The Split tool can split one note into multiple subnodes.
 
-
-
 In the Split tool, the Separator String is the symbol that used to split the note, its using the regular expression syntax, the program will search for the Sparator String in the note, then split the text before and after the Separator String into two parts, then save them to the different child nodes. the Title String is also use the regular expression syntax, the program will search the Title String in the splitted text, then the Title String will be used as the name of the child node. If the Include Separator option is checked, the Separator String will be include in the splitted text, otherwise it will not be include. If the "Add Prefix Number" option is checked, a serial number will be added to the beginning of the subnode name, the length of the number is specified in the edit box which follow the option.
 
-
-
-
-
-
+　
 
 The Rename tool can search for a string in the node name or the note, then replace it with the specified string, and then rename the node using the replaced result.
 
-
-
 In the Rename tool, the Search String and Replace String must use regular expression. The Rename operation will be applied to the current node and its descendant nodes, if a node's search result is empty, it will be ignored, it will not be renamed. If you checked the "Only affect at specified depth" option, only nodes with a specified depth will be renamed, and nodes not belonging to this depth will be ignored.
 
-
-
-
-
-
+　
 
 The Script tool can perform Multi-Replace on multiple nodes. You can edit the script in the Script tool, or you can use the Main Program to open the script database directly for editing. The script database is placed in the "config" directory and the file name is "script.tdb".
 
-
-
 The Name Filter option in the Script tool is used to specify the node name to be filtered. The filter condition uses regular expression syntax. Only nodes whose names match the filter condition execute the Script.
-
-
 
 You can see the Script menu in the popup menu of the Note Editor, which lists all the script names. You can use it to perform script operations on the Current Note or on the Selected Text.
 
-
-
-
-
-
+　
 
 The content of the script is very simple, it is the duplication of two lines: one line is the search for content, one line is the replace content, the search for content must begin with "srch=", and the replace content must begin with "repl=", such two lines can be repeated multiple times, for example:
 
-
-
-----------
-
+```
 srch=Dad
-
 repl=Son
 
-
-
 srch=Mom
-
 repl=Daughter
-
-----------
-
-
+```
 
 This script will replace all "Dad" with "Son", and replace all "Mom" with "Daughter".
 
-
-
-
-
-
+　
 
 You can use "case=True" to specify CaseSensitive or "case=False" to specify CaseInSensitive, for example:
 
-
-
-----------
-
+```
 case=True
 
-
-
 srch=Dad
-
 repl=Son
-
-
 
 case=False
 
-
-
 srch=Mom
-
 repl=Daughter
-
-----------
-
-
+```
 
 case=True is the default setting.
 
-
-
-
-
-
+　
 
 In addition, you can use "mode=" to specify the search rule, there are 3 rules to chiose:
-
-
 
 mode=General
 
@@ -477,195 +325,113 @@ mode=RegExpr
 
 mode=OneToOne
 
-
-
 the General mode is the default mode, which is an ordinary search and replace function.
-
-
-
-The RegExpr mode is used like this:
-
-
 
 The RegExpr mode is to use Regular Expression to search and replace, usage is as follows:
 
-
-
-----------
-
+```
 mode=RegExpr
 
-
-
 srch=([a-zA-Z])([0-9])
-
 repl=$1 $2
-
-
 
 srch=([0-9])([a-zA-Z])
-
 repl=$1 $2
-
-----------
-
-
+```
 
 This script will add a Space Character between all letters and numbers.
 
-
-
 The OneToOne mode is a one-to-one general search and replace, usage is as follows:
 
-
-
-----------
-
+```
 mode=OneToOne
-
 case=False
 
-
-
 srch=Dad|Mom|Cat|Chicken
-
 repl=Son|Daughter|Dog|Duck
-
-----------
-
-
+```
 
 This script will replace "Dad" with "Son", replace "Mom" with "Daughter", replace "Cat" with "Dog", replace "Chicken" with "Duck". This mode can't use regular expression. If you want to search for "|", you can use \\x7C to search it.
 
-
-
-
-
-
+　
 
 In addition, you can use "loop=" to specify the number of loop for some replace operation, for example:
 
-
-
-----------
-
+```
 mode=RegExpr
-
-
 
 loop=9999
 
 srch=“([^“”]*)“
-
 repl=“$1”
 
-
-
 srch=”([^“”]*)”
-
 repl=”$1“
 
 loop=End
-
-----------
-
-
+```
 
 This script will execute replace operation between "loop=9999" and "loop=End" many times, if the search from content is:
 
-
-
-“AAA”,“BBB“,”CCC“,”DDD“
-
-
+`“AAA”,“BBB“,”CCC“,”DDD“`
 
 Then the script will replace it to:
 
-
-
-“AAA”,“BBB”,“CCC”,“DDD”
-
-
+`“AAA”,“BBB”,“CCC”,“DDD”`
 
 This script will not loop 9999 times, if no matches are found in a loop, the loop will be aborted. If there is no scripts after "loop=End", the "loop=End" can be omitted. you can also use "loop=" like this (there are 2 loops, one is from the first "loop=9999" to the second "loop=9999", another is from the second "loop=9999" to the end):
 
-
-
-----------
-
+```
 mode=RegExpr
-
-
 
 loop=9999
 
 srch=“([^“”]*)“
-
 repl=“$1”
 
-
-
 srch=”([^“”]*)”
-
 repl=”$1“
-
-
 
 loop=9999
 
 srch=‘([^‘’]*)‘
-
 repl=‘$1’
 
-
-
 srch=’([^‘’]*)’
-
 repl=’$1‘
-
-----------
-
-
+```
 
 Every time a "loop=n" (n>0) is encountered, the previous loop will start executing.
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Others --- ]
 
-
+　
 
 You can set the font name and font size in the Options dialog box, if the font name set is empty, the system default font name is used, if the font size is set to 0, the system default font size is used.
 
-
-
 You can also use "Ctrl + MouseWheel" or "Ctrl + Shift + MouseWheel" to adjust the font size.
-
-
 
 You can switch between bright theme and dark theme, and you can also customize the foreground and background colors for each theme.
 
-
-
 When you perform a Collapse operation, if the current node has no children, its parent node is collapsed. If you hold down the Shift key, you can collapse to the Root Node.
-
-
 
 In the case of the TreeBar is closed, you can use "Ctrl + PageUp" and "Ctrl + PageDown" to switch nodes for browsing.
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Partial Shortcuts --- ]
 
-
+　
 
 Search                        : Ctrl + F
 
@@ -675,25 +441,25 @@ Next Search Result            : F4
 
 Utils                         : Ctrl + G
 
-
+　
 
 Recycle node                  : Ctrl + Shift + Delete
 
 Delete node                   : Alt + Shift + Delete
 
-
+　
 
 Select the previous node      : Ctrl + PageUp
 
 Select the next node          : Ctrl + PageDown
 
-
+　
 
 Undo                          : Ctrl + Z
 
 Redo                          : Ctrl + Shift + Z / Ctrl + Y
 
-
+　
 
 Toggle MenuBar                : F5
 
@@ -707,33 +473,33 @@ Toggle InfoBar                : F10 /  Alt + 2
 
 Toggle RecyBar                : F8  /  Alt + 3
 
-
+　
 
 Toggle FullScreen             : F11
 
 Toggle FullWindow             : F12
 
-
+　
 
 Toggle Theme                  : Ctrl + Q / Alt + 4
 
-
+　
 
 Help                          : F1 / Shift + F1
 
+　
 
+　
 
-
-
-
+　
 
 [ --- Language Files --- ]
 
-
+　
 
 You can put your own language file in the "languages" directory to localize the program. The language corresponding to each language file is as follows:
 
-
+　
 
 TomiNote.af.po    = Afrikaans
 
@@ -1089,185 +855,119 @@ TomiNote.zh_tw.po = Chinese(Taiwan)
 
 TomiNote.zu.po    = Zulu
 
-
-
-
+　
 
 　
 
-
-
 　
-
-
-
-　
-
-
 
 [ --- 注意 --- ]
 
-
+　
 
 本程序仅支持“Unicode UCS-2”范围内的字符（0000～FFFF）。如果你的数据库中存在超出该范围的字符，则“历史记录”和“搜索替换”功能将出现异常。
 
-
-
 本程序使用 SQLite3 作为数据库引擎，你需要安装 SQLite3 才能正常使用本程序，或者你也可以把 SQLite3 的动态链接库文件（在 Windows 中是 sqlite3.dll，在 Linux 中是 libsqlite3.so）放到本程序所在目录中的“lib”目录中即可。
-
-
 
 本程序的所有配置信息都存放在与本程序同名的“.ini”文件中，你可以删除配置文件以恢复程序的默认设置。配置文件存放在 config 目录中。
 
-
-
 本程序使用动态载入节点的方式，当打开数据库时，并不会载入所有节点，只会载入第一层节点，当你展开某个节点时，才会载入它的下一级节点，所以你不必担心数据太多造成加载太慢，但是你的节点数量不应该超过 2147483640 个，这是本程序所使用的整数类型所决定的，你可以修改本程序的源代码使它支持更多的节点数量，但同时也会占用更多的数据库空间。需要注意的是，当你使用“替换功能”或“脚本功能”的时候，所有被搜索到的节点都会被自动加载，因为要处理它们的历史记录信息。
-
-
 
 你可以使用命令行参数 --c 或 --config 来指定配置文件的存放目录，例如：--config=~/.config/TomiNote
 
-
-
 你可以使用命令行参数 --l 或 --lang 来指定语言文件的存放目录，例如：--lang=/usr/share/TomiNote/languages
 
+　
 
+　
 
-
-
-
+　
 
 [ --- 移动和复制节点 --- ]
 
-
+　
 
 你可以使用“上移”或“下移”功能来移动选定的节点，如果你上移第一个节点，则该节点会被移到最后，如果你下移最后一个节点，则该节点会被移到最前。
 
-
-
 你也可以使用“左移”或“右移”功能来移动节点，节点看起来就像被左移或右移一样，需要注意的是，如果即将“右移”的节点处于“展开”状态，那么右移之后，它的所有子节点将被移到自身之后，如果处于“收起”状态，则它的子节点将保持不变（这样更符合你希望看到的样子）。
-
-
 
 你还可以拖拽节点，方法如下：
 
-
-
-
-
-
+　
 
 移动到目标之前：
 
 Clrl + Shift + 拖拽 -> 释放鼠标按键 -> 释放 Ctrl 和 Shift 键
 
-
-
 移动到目标之后：
 
 Ctrl + 拖拽 -> 释放鼠标按键 -> 释放 Ctrl 键
-
-
 
 移动到目标子节点最前：
 
 Clrl + Shift + 拖拽 -> 释放 Ctrl 和 Shift 键 -> 释放鼠标按键
 
-
-
 移动到目标子节点最后：
 
 Clrl + 拖拽 -> 释放 Ctrl 键 -> 释放鼠标按键
 
-
-
-
-
-
+　
 
 复制到目标之前：
 
 Alt + Shift + 拖拽 -> 释放鼠标按键 -> 释放 Alt 和 Shift 键
 
-
-
 复制到目标之后：
 
 Alt + 拖拽 -> 释放鼠标按键 -> 释放 Alt 键
-
-
 
 复制到目标子节点最前：
 
 Alt + Shift + 拖拽 -> 释放 Alt 和 Shift 键 -> 释放鼠标按键
 
-
-
 复制到目标子节点最后：
 
 Alt + 拖拽 -> 释放 Alt 键 -> 释放鼠标按键
 
-
-
-
-
-
+　
 
 拖拽操作有一个特性，如果你只使用 Ctrl 或 Alt 键进行拖拽（没有使用 Shift 键），那么如果你是向前拖拽，则可以将节点拖拽到目标之前，如果是向后拖拽，则可以将节点拖拽到目标之后。例如：
 
-
-
-
-
-
+　
 
 移动到目标之前：
 
 Ctrl + 拖拽（向前移动） -> 释放鼠标按键 -> 释放 Ctrl 键
 
-
-
 移动到目标之后：
 
 Ctrl + 拖拽（向后移动） -> 释放鼠标按键 -> 释放 Ctrl 键
 
-
-
-
-
-
+　
 
 复制到目标节点之前：
 
 Alt + 拖拽（向前移动） -> 释放鼠标按键 -> 释放 Alt 键
 
-
-
 复制到目标节点之后：
 
 Alt + 拖拽（向后移动） -> 释放鼠标按键 -> 释放 Alt 键
 
-
-
-
-
-
+　
 
 你可以从目录树拖拽节点到回收站，也可以从回收站拖拽节点到目录树。
 
-
-
 注意：如果你的系统不支持“Alt + 拖拽”操作，你可以使用“Ctrl + Alt + 拖拽”实现节点的复制。
 
+　
 
+　
 
-
-
-
+　
 
 [ --- 最近打开的文件 --- ]
 
-
+　
 
 在“文件”菜单中会列出“最近打开的文件”，该列表中的菜单顺序不会发生改变，方便你快速找到上次打开的文件，如果你打开的文件数量超过 10 个，则最早打开的文件项将被移除。如果你想删除某个文件项，可按住 Shift 键不放，然后点击该文件项即可。
 
